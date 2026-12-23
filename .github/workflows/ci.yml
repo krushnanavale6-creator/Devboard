@@ -1,4 +1,4 @@
-# Goal: Buiild the image for devboard frontend and push to docker Hub
+# Goal: Buiild the image for devboard frontend and push to docker Hub added node linter for linting and finding error in code and debug it
 name: CIonly
 
 on: 
