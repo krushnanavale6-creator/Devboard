@@ -24,5 +24,6 @@ jobs:
       - name: Docker Build and push
         uses: docker/build-push-action@v7
         with:
+          context:
           push: true
           tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-fe-master:latest
