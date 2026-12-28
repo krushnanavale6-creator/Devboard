@@ -1,4 +1,3 @@
-
 const API = "http://localhost:8080/api/deployments";
 
 document.getElementById("deployBtn").onclick = async () => {
@@ -20,6 +19,7 @@ document.getElementById("deployBtn").onclick = async () => {
 
         loadDeployments();
     } catch (error) {
+        console.error("Deploy error:", error);
         message.textContent = "Could not connect to backend.";
     }
 };
@@ -47,6 +47,7 @@ async function loadDeployments() {
             history.appendChild(item);
         });
     } catch (error) {
+        console.error("Load error:", error);
         document.getElementById("message").textContent =
             "Could not load deployment history.";
     }
