@@ -29,15 +29,19 @@ jobs:
              
             - name: Install Npm packages
               run: npm install
+              working-directory: frontend
 
             - name: Run Linter
               run: npm run lint
+              working-directory: frontend
 
             - name: Run npm tests
               run: npm test
+              working-directory: frontend
             
             - name: Build Frontend
               run: npm run build 
+              working-directory: frontend
              
             - name: Docker setup [Login]
               uses: docker/login-action@v4
