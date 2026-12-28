@@ -58,7 +58,7 @@ jobs:
 
         defaults:
           run:
-            working-directory: ./backend
+            working-directory: ./backend1
         steps:
             - name: Checkout Code
               uses: actions/checkout@v7
@@ -87,6 +87,6 @@ jobs:
             - name: Docker Build and Push
               uses: docker/build-push-action@v7
               with:
-                context: ./backend
+                context: ./backend1
                 push: true
                 tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-be-master:latest
