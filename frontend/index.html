@@ -1,35 +1,22 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevBoard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>DevBoard</h1>
-        <p>Your developer workspace</p>
-    </header>
 
-    <main>
-        <section class="card">
-            <h2>Welcome, Developer!</h2>
-            <p id="message">Your CI/CD journey starts here.</p>
-            <button type="button" id="deployBtn">Simulate Deployment</button>
-        </section>
+    <h1>DevBoard</h1>
 
-        <section class="card">
-            <h2>Project Status</h2>
-            <p>Frontend: <span class="status">Ready</span></p>
-            <p>Docker: <span class="status">Coming Soon</span></p>
-            <p>CI/CD: <span class="status">In Progress</span></p>
-        </section>
-    </main>
+    <button id="deployBtn">Deploy Now</button>
 
-    <footer>
-        <p>DevBoard | Learning Docker and GitHub Actions</p>
-    </footer>
+    <p id="message"></p>
+
+    <h2>Deployment History</h2>
+    <button id="refreshBtn">Refresh</button>
+
+    <ul id="history"></ul>
 
     <script src="script.js"></script>
 </body>
