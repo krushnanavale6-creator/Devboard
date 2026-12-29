@@ -3,17 +3,20 @@
 name: CD
 
 on:
-  workflow_run:
-    workflows: ["Continuous Integration"]
-    types:
-      - completed
-    branches:
-      - main
-  workflow_dispatch:
+  # workflow_run:
+  #   workflows: ["Continuous Integration"]
+  #   types:
+  #     - completed
+  #   branches:
+  #     - main
+  # workflow_dispatch:
+  workflow_call:
+    
 
 jobs:
   deploy:
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
+    # added the deploy job if frontend and backend jobs are successful then only deploy the containers
+    # if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: self-hosted
     steps:
       - name: Checkout code

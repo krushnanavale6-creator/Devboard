@@ -90,3 +90,8 @@ jobs:
                 context: ./backend1
                 push: true
                 tags: ${{ vars.DOCKERHUB_USERNAME }}/devboard-be-master:latest
+    
+    deploy:
+        needs: [frontend, backend]
+        uses: ./.github/workflows/cd2.yml
+        secrets: inherit
