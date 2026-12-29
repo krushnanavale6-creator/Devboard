@@ -30,11 +30,10 @@ jobs:
         with:
           username: ${{ vars.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-
-      - name: Create Environment File
-        run: cp .env.example .env
       
       - name: Deploy the containers with Docker Compose
+        env:
+          DOCKERHUB_USERNAME: ${{ vars.DOCKERHUB_USERNAME }}
         run: |
           docker compose pull
           docker compose up -d
