@@ -1,4 +1,4 @@
-# Goal: To deploy the images from ci steps once the CI workflow is successful and the images are pushed.
+# Goal: To deploy the images from ci steps once the CI workflow is successful and the images are pushed then it deploy to the server.
 
 name: CD
 
