@@ -1,0 +1,15 @@
+
+services:
+  frontend:
+    image: ${{ vars.DOCKERHUB_USERNAME }}/devboard-fe-master:latest
+    ports:
+      - "80:80"
+    restart: unless-stopped
+
+  backend:
+    image: ${{ vars.DOCKERHUB_USERNAME }}/devboard-be-master:latest
+    ports:
+      - "8080:8080"
+    environment:
+      SPRING_PROFILES_ACTIVE: ${SPRING_PROFILES_ACTIVE:-default}
+    restart: unless-stopped
