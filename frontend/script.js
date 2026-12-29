@@ -1,4 +1,4 @@
-const API = "http://localhost:8080/api/deployments";
+const API = "http://18.232.170.244/:8080/api/deployments";
 
 document.getElementById("deployBtn").onclick = async () => {
     const message = document.getElementById("message");
