@@ -89,10 +89,11 @@
 				<artifactId>maven-checkstyle-plugin</artifactId>
 				<version>3.6.0</version>
 				<configuration>
-					<configLocation>checkstyle.xml</configLocation>
+					<configLocation>google_checks.xml</configLocation>
 					<failsOnError>true</failsOnError>
 				</configuration>
 			</plugin>
+
 
 		</plugins>
 	</build>
