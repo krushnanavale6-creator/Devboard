@@ -1,13 +1,13 @@
 
 services:
   frontend:
-    image: ${{DOCKERHUB_USERNAME}}/devboard-fe-master:latest
+    image: ${DOCKERHUB_USERNAME}/devboard-fe-master:latest
     ports:
       - "80:80"
     restart: unless-stopped
 
   backend:
-    image: ${{DOCKERHUB_USERNAME}}/devboard-be-master:latest
+    image: ${DOCKERHUB_USERNAME}/devboard-be-master:latest
     ports:
       - "8080:8080"
     environment:
